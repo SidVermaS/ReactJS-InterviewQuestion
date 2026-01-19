@@ -1,0 +1,7 @@
+.container{
+    /* background: #98ee17; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+}

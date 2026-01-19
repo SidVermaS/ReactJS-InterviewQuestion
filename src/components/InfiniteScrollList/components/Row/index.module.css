@@ -1,0 +1,12 @@
+.container  {
+    width: 45rem;
+    padding: 0.5rem 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 2px 2px 2px 1px rgba(0, 0, 0, 0.2);
+    border-radius: 0.25rem;
+}
+.bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
